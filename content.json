@@ -78,14 +78,14 @@
       "bank": "Chưa cập nhật ngân hàng",
       "number": "Chưa cập nhật",
       "holder": "",
-      "qr": "images/qr/chua-cap-nhat.svg"
+      "qr": "images/qr/no-image.svg"
     },
     {
       "label": "Cô Dâu - Mai Thảo",
       "bank": "Chưa cập nhật ngân hàng",
       "number": "Chưa cập nhật",
       "holder": "",
-      "qr": "images/qr/chua-cap-nhat.svg"
+      "qr": "images/qr/no-image.svg"
     }
   ],
   "saveQrLabel": "Lưu QR",
