@@ -77,16 +77,16 @@
   "guestbookMessagePlaceholder": "Nhập lời chúc*",
   "gifts": [
     {
-      "label": "Chú Rể - Quốc Hải",
+      "label": "Cô dâu - Mai Thảo",
       "bank": "Techcombank",
-      "number": "19033521001018",
+      "number": "19037189848015",
       "holder": "",
-      "qr": "uploads/787b2f1d9065.jpg"
+      "qr": "uploads/65df2496ffb9.jpg"
     },
     {
       "label": "Cô Dâu - Mai Thảo",
       "bank": "Techcombank",
-      "number": "19037189848015",
+      "number": "19033521001018",
       "holder": "",
       "qr": "uploads/09207dd10a9e.jpg"
     }
