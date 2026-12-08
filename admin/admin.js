@@ -125,6 +125,12 @@
       D.guests = D.guests || [];
       var base = location.href.replace(/[?#].*$/, '').replace(/admin\/(index\.html)?$/, '');
       var wrap = el('div', {}, [el('h3', { text: 'Danh sách khách / tập thể' }), el('p', { class: 'hint', text: 'Mỗi dòng là một link riêng: ' + base + '?k=<mã>. Tên hiển thị trong thiệp sau chữ "TRÂN TRỌNG KÍNH MỜI:". Link thường (không có ?k=) hiện chữ mặc định (QUÝ KHÁCH). Mẹo: ' + base + '?to=Tên bất kỳ cũng hiển thị tên đó mà không cần thêm vào danh sách.' })]);
+      var vInp = el('input', { type: 'text', value: '', placeholder: 'VD: 3 (để trống = link thường)', style: 'max-width:220px' }), allBtn = el('button', { type: 'button', class: 'sm', text: 'Sao chép tất cả link' });
+      allBtn.addEventListener('click', function () {
+        var v = vInp.value.trim().replace(/[^0-9a-z]/gi, ''), txt = D.guests.filter(function (g) { return g.name && g.slug; }).map(function (g) { return g.name + '\t' + base + '?k=' + encodeURIComponent(g.slug) + (v ? '&v=' + v : ''); }).join('\n');
+        (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () { toast('Đã sao chép ' + txt.split('\n').length + ' link'); }, function () { toast('Trình duyệt chặn sao chép'); });
+      });
+      wrap.appendChild(el('div', { class: 'f wide' }, [el('span', { text: 'Sao chép toàn bộ danh sách (tên + link). Thêm &v=… chỉ khi cần làm mới khung xem trước của link đã gửi:' }), el('div', { class: 'img' }, [vInp, allBtn])]));
       wrap.appendChild(listEditor(D.guests, function () { return { name: '', slug: '' }; }, function (it) {
         var link = el('input', { type: 'text', readonly: 'readonly' }), copy = el('button', { type: 'button', class: 'sm', text: 'Sao chép link' });
         function refresh() { link.value = it.slug ? base + '?k=' + encodeURIComponent(it.slug) : '(chưa có mã)'; }
