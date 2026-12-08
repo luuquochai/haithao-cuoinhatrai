@@ -17,7 +17,6 @@
       '<meta property="og:locale" content="vi_VN"/>',
       '<meta property="og:title" content="' + esc(title) + '"/>',
       '<meta property="og:description" content="' + esc(desc) + '"/>',
-      '<meta property="og:url" content="' + esc(url) + '"/>',
       img ? '<meta property="og:image" content="' + esc(img) + '"/>' : '',
       img ? '<meta property="og:image:alt" content="' + esc(title) + '"/>' : '',
       '<meta name="twitter:card" content="summary_large_image"/>',
