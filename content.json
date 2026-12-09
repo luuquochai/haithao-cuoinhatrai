@@ -51,8 +51,8 @@
   "countdownPast": "Đã diễn ra",
   "calendarEventTitle": "Đám cưới {groomFull} & {brideFull}",
   "calendarEventDetails": "Tiệc cưới của {groomFull} & {brideFull} tại {venueAddress}",
-  "mapEmbedUrl": "https://www.google.com/maps?q=216%20%C4%90i%E1%BB%87n%20Bi%C3%AAn%20Ph%E1%BB%A7%2C%20Nam%20Ph%C6%B0%E1%BB%9Bc%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng&z=17&output=embed",
-  "mapDirectionsUrl": "https://www.google.com/maps/search/?api=1&query=216%20%C4%90i%E1%BB%87n%20Bi%C3%AAn%20Ph%E1%BB%A7%2C%20Nam%20Ph%C6%B0%E1%BB%9Bc%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng",
+  "mapEmbedUrl": "https://www.google.com/maps?cid=3512247148949613615&output=embed",
+  "mapDirectionsUrl": "https://maps.app.goo.gl/Qim7fn8FCGiPV24D6",
   "creditLink": "https://chungdoi.com",
   "credit": "chungdoi.com",
   "gallery": [
