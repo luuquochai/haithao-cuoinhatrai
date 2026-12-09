@@ -1,4 +1,4 @@
-# ht-wd-gift
+# haithao-cuoinhatrai
 
 Wedding invitation (Minimalism Đỏ Đậm) - plain HTML/CSS/JS with an admin page.
 

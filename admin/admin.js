@@ -225,7 +225,7 @@
   // "server": node server.js (cookie login, data/content.json)   "github": static hosting, commits to the repo via GitHub API
   var BE = { mode: 'server' };
   var PREV = {}; // path -> data URL of images uploaded in this session (not yet published by Pages)
-  var GH_DEFAULT = { repo: 'luuquochai/ht-wd-gift', branch: 'main', token: '' };
+  var GH_DEFAULT = { repo: 'luuquochai/haithao-cuoinhatrai', branch: 'main', token: '' };
   function ghGuess() {
     var m = /^([^.]+)\.github\.io$/.exec(location.hostname), seg = location.pathname.split('/')[1];
     return m && seg && seg !== 'admin' ? m[1] + '/' + seg : GH_DEFAULT.repo;
