@@ -104,6 +104,31 @@
   "autoScroll": 1,
   "autoScrollSpeed": 50,
   "guestPrefix": "TRÂN TRỌNG KÍNH MỜI:",
-  "guests": [],
+  "guests": [
+    {
+      "name": "V/C ANH NHÃ",
+      "slug": "v-c-anh-nha"
+    },
+    {
+      "name": "V/C BẠN MAI LAN",
+      "slug": "v-c-ban-mai-lan"
+    },
+    {
+      "name": "V/C BẠN HIỀN LƯƠNG",
+      "slug": "v-c-ban-hien-luong"
+    },
+    {
+      "name": "EM VŨ + ❤️",
+      "slug": "em-vu"
+    },
+    {
+      "name": "BẠN NHƯ NGUYỄN + ❤️",
+      "slug": "ban-nhu-nguyen"
+    },
+    {
+      "name": "BẠN THANH NGÂN + ❤️",
+      "slug": "ban-thanh-ngan"
+    }
+  ],
   "guestbookApi": "https://script.google.com/macros/s/AKfycbxmZK4n-ZG8eY40r_JeVngPtWuR1vWMfG48NDKh43IO2dbehjpevThxZVh52eaHZjtCBg/exec"
 }
