@@ -128,6 +128,10 @@
     {
       "name": "BẠN THANH NGÂN + ❤️",
       "slug": "ban-thanh-ngan"
+    },
+    {
+      "name": "Bạn Ngọc Anh",
+      "slug": "ban-ngoc-anh"
     }
   ],
   "guestbookApi": "https://script.google.com/macros/s/AKfycbxmZK4n-ZG8eY40r_JeVngPtWuR1vWMfG48NDKh43IO2dbehjpevThxZVh52eaHZjtCBg/exec"
