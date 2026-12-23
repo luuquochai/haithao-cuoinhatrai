@@ -132,6 +132,10 @@
     {
       "name": "Bạn Ngọc Anh",
       "slug": "ban-ngoc-anh"
+    },
+    {
+      "name": "Vợ chồng bạn Thông",
+      "slug": "vo-chong-ban-thong"
     }
   ],
   "guestbookApi": "https://script.google.com/macros/s/AKfycbxmZK4n-ZG8eY40r_JeVngPtWuR1vWMfG48NDKh43IO2dbehjpevThxZVh52eaHZjtCBg/exec"
