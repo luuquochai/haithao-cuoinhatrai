@@ -72,7 +72,13 @@
   ],
   "dressColors": [],
   "timeline": [],
-  "guestbook": [],
+  "guestbook": [
+    {
+      "name": "Em Tài Lê",
+      "message": "Chúc Anh Chị trăm năm hạnh phúc! <3",
+      "time": ""
+    }
+  ],
   "guestbookNamePlaceholder": "Nhập tên*",
   "guestbookMessagePlaceholder": "Nhập lời chúc*",
   "gifts": [
